@@ -15,7 +15,7 @@
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
-    "@tanstack/react-form": "^1.33.5",
+    "@tanstack/react-form": "^1.33.6",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
